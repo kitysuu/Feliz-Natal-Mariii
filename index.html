@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a27">
+  <meta name="description" content="Uma pequena surpresa de Natal, feita com carinho.">
+  <title>Uma surpresa de Natal</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <main class="page-shell">
+    <header class="topline">
+      <span class="topline__icon" aria-hidden="true">✳</span>
+      <span>Algo simples mas feito com carinho</span>
+      <span class="topline__icon" aria-hidden="true">✳</span>
+    </header>
+
+    <section class="hero" aria-labelledby="page-title">
+      <!-- TEXTOS DA TELA INICIAL: altere esta linha, o título e a introdução em index.html -->
+      <p class="eyebrow"><span aria-hidden="true">✦</span> Uma surpresa feita para minha menina. <span aria-hidden="true">✦</span></p>
+      <h1 id="page-title">Um Natal muito<br>melhor tendo <em>você</em> ao meu lado</h1>
+      <p class="intro">Fiz algo simpleszinho apenas para não passar batido.<br>Espero que gostekkkkk foi oq deu por agora 🖤🤍</p>
+
+      <div class="gift-scene">
+        <span class="sparkle sparkle--one" aria-hidden="true">✦</span>
+        <span class="sparkle sparkle--two" aria-hidden="true">✧</span>
+        <span class="sparkle sparkle--three" aria-hidden="true">✦</span>
+        <div class="gift" aria-hidden="true">
+          <div class="gift__lid"><span class="gift__bow"></span></div>
+          <div class="gift__box"><span class="gift__ribbon"></span></div>
+        </div>
+      </div>
+
+      <!-- TEXTO DO BOTÃO: altere "Abrir minha surpresa" e "Ver a surpresa de novo" -->
+      <button class="reveal-button" id="reveal-button" type="button" aria-expanded="false" aria-controls="surprise">
+        <span class="button-label">Abra aqui.</span>
+        <span class="button-arrow" aria-hidden="true">💕</span>
+      </button>
+      <p class="hint">Clique para abrir</p>
+    </section>
+
+    <section class="surprise" id="surprise" aria-labelledby="surprise-title" hidden>
+      <div class="surprise__card">
+        <span class="card-star" aria-hidden="true">✦</span>
+        <p class="eyebrow">Clique nas imagens</p>
+        <h2 id="surprise-title">Feliz Natal meu Amor!!!🖤🤍</h2>
+
+        <!-- PERSONALIZAR IMAGENS E TEXTOS: troque os src das imagens e o texto dentro de photo-caption. -->
+        <!-- Exemplo: src="imagens/nossa-foto-1.jpg". Clique em cada foto para alternar o texto. -->
+        <div class="memory-gallery" aria-label="Fotos personalizáveis">
+          <button class="memory-photo memory-photo--small" type="button" aria-pressed="false">
+            <img src="fotoeu.jpg" alt="Primeira foto da surpresa" data-photo-slot="1">
+            <span class="photo-label">SUA IMAGEM 1</span>
+            <span class="photo-caption">Eu Amo seu olho, seu sorriso, tua maneira de olhar, a maneira em que você se comporta, você é perfeita de maneira única, muita mais linda do que pensa, melhore essa autoestimakkkkkkkkkkkkk MINHA MULHER É MUITO GATA E NEM PERCEBE ISSO CARA, po HSUAHSUAHUSHAUSH reparar em você me faz perder a mente, eu me perco no teu sorriso, no seu olhar e no teu jeito.</span>
+          </button>
+          <button class="memory-photo memory-photo--featured" type="button" aria-pressed="false">
+            <img src="foto1.jpg" alt="Foto principal da surpresa" data-photo-slot="2">
+            <span class="photo-label">SUA IMAGEM 2</span>
+            <span class="photo-caption"> Começamos de maneira meio exótica, mas que bom q começamoskkkkkkkkkk eu te amo muito, e fico feliz por todos nossos momentos e conversas, você é incrível e muito melhor do que você pensa.</span>
+          </button>
+          <button class="memory-photo memory-photo--small" type="button" aria-pressed="false">
+            <img src="fotomari.jpg" alt="Terceira foto da surpresa" data-photo-slot="3">
+            <span class="photo-label">SUA IMAGEM 3</span>
+            <span class="photo-caption">Menininha, a maneira como você se esforça e se dedica é impressionante, e eu me sinto muito feliz por ter você ao meu lado, e quero que você se valorize mais e veja como voce é incrivel tambem, me impressiona a forma como você é e faz as coisas, voce é uma menina MUITOOO FODA.</span>
+          </button>
+        </div>
+
+        <!-- MODAL DAS FOTOS: ao clicar em uma imagem, ela aumenta aqui. -->
+        <div class="photo-modal" id="photo-modal" role="dialog" aria-modal="true" aria-labelledby="photo-modal-caption" hidden>
+          <button class="photo-modal__backdrop" type="button" aria-label="Fechar foto ampliada"></button>
+          <div class="photo-modal__content">
+            <button class="photo-modal__close" type="button" aria-label="Fechar foto ampliada">×</button>
+            <img class="photo-modal__image" src="" alt="">
+            <p class="photo-modal__caption" id="photo-modal-caption"></p>
+          </div>
+        </div>
+
+        <!-- TEXTO PRINCIPAL: escreva aqui sua mensagem personalizada -->
+        <p class="message">Espero que tenha gostado, queria poder te dar coisas melhores, você definitivamente merece e é muito importante para mim, Eu te Amo.</p>
+
+        <!-- ASSINATURA: altere o nome ou a frase final -->
+        <p class="signature">Com carinho, <span>alguém que te ama e que ira te amar por muito tempo </span> <span aria-hidden="true">♡</span></p>
+        <button class="again-button" id="again-button" type="button">Voltar inicio</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span aria-hidden="true">🤍</span>
+      <p>Um primeiro natal nosso juntos, primeiro de muitos</p>
+      <span aria-hidden="true">🤍</span>
+    </footer>
+  </main>
+</body>
+</html>
